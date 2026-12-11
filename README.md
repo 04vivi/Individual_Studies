@@ -38,6 +38,3 @@ stateDiagram-v2
     Step10 : 完成訓練，對比一開始的孿生是否一樣
     Step10 --> [*] 
 ```
-    Step4a1 : 4.1 使用者再回去與AI溝通
-    Step4a1 --> Step2
-```
