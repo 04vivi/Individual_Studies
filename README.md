@@ -27,7 +27,10 @@ stateDiagram-v2
     Step6 : 6.使用螢幕鏡頭監測使用者姿勢是否正確
     Step6 --> Step6.a : 錯誤
     Step6 --> Step7 : 正確
-    Step6.a : 6.1 AI及時出聲提醒
+    Step6.1 : 6.1 AI及時出聲提醒
+    Step6.2 : 使用者調整
+    Step6.1 --> Step 6.2
+    Step6.2 --> Step7 
     Step7 : 7.AI繼續偵測執行
     Step7 --> Step8
     Step8 : 若使用者在訓練過程中受傷
