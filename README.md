@@ -10,7 +10,7 @@ stateDiagram-v2
     [*] --> Step0
     Step0 : 0.使用者輸入身體資訊
     Step0 -->Step1
-    Step1 : 1.使用者先與AI溝通想訓練的部位及方式
+    Step1 : 1.使用者與AI溝通想訓練的部位及方式
     Step1 --> Step2
     Step2 : 2.由AI生成訓練菜單
     
@@ -20,7 +20,7 @@ stateDiagram-v2
     Step4 : 4.使用者確認是否為想要的訓練方式
     
     Step4 --> Step5 : 是
-    Step4 --> Step4a1 : 否
+    Step4 --> Step1 : 否
 
     Step5 : 5.使用者開始訓練
     Step5 --> Step6
